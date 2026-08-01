@@ -1,0 +1,1 @@
+Welcome to the NSU Companion: Smart Cafeteria & Pre-Ordering System wiki!
