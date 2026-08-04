@@ -4,7 +4,9 @@
 ## Figure 1 — NSU Companion 3-Tier Layered Client–Server Architecture
 
 <p align="center">
-  <img src="images/architecture-diagram.png" width="900">
+ 
+<img width="1090" height="962" alt="b2c7efea-bae8-4d87-928c-4449e74de76a" src="https://github.com/user-attachments/assets/b20f5f7c-4d0c-46ec-86ee-be0f2e3ac8b6" />
+
 </p>
 
 ---
