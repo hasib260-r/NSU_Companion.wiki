@@ -46,15 +46,15 @@
 
 #### 📄 Documentation & Feature Selection
 
-- Rumi will work on project documentation and participate in selecting the six project features.
+- Faruque Hossain Rumi will work on project documentation and participate in selecting the six project features.
 
 #### 🎨 Frontend Feature Planning
 
-- Hasibur will work on feature selection and related frontend feature planning.
+-Md  Hasibur will work on feature selection and related frontend feature planning.
 
 #### ⚙️ Backend Framework and frontend feature
 
-- Mansib will work on selecting backend framework and  also related frontend planning.
+- Mansib Newaz will work on selecting backend framework and  also related frontend planning.
 
 ---
 
