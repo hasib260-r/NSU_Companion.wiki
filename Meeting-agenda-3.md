@@ -12,7 +12,7 @@
 - Frontend development using React.js is in progress.
 - The team needs to plan unit testing for the implemented frontend features.
 - Suitable unit testing tools for React.js will be discussed.
-- The team will discuss **React Testing Library** and **Vitest** for frontend testing.
+- The team will discuss **React Testing Library** and **Vitest** for frontend testing and python testing tools for backend.
 - The team will discuss the backend development approach using **Node.js**.
 - Frontend, backend, database, and testing activities should be coordinated during implementation.
 
@@ -24,7 +24,7 @@
 - Discuss **React Testing Library** for React component and user interaction testing.
 - Discuss **Vitest** as a unit testing framework.
 - Discuss how the selected testing tools can be used together for frontend testing.
-- Discuss the Node.js backend development approach.
+- Discuss the Node.js backend development approach and testing backend.
 - Discuss frontend-backend integration requirements.
 - Discuss the testing workflow for implemented features.
 
@@ -45,11 +45,11 @@
 
 ### Task Assignments
 
-#### 🧪 React Testing Tool
+#### 🧪 React Testing Tool vitest and backend test
 
-- Faruqe Hossain Rumi will select and evaluate a suitable React testing tool for unit testing.
+- Faruqe Hossain Rumi will select and evaluate a suitable React testing tool for unit testing also backend test for feature.
 
-#### 🔍 Review
+#### 🔍 
 
 - Md Hasibur will review the testing-related tasks and current development activities.
 
@@ -63,6 +63,7 @@
 
 - Review React Testing Library for frontend testing.
 - Evaluate Vitest for unit test execution.
+- evaluate backend testing which is python testing tool
 - Determine the appropriate testing setup for the React.js project.
 - Continue React.js frontend development.
 - Continue Node.js backend development and planning.
