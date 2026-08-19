@@ -25,7 +25,7 @@
 - **React Testing Library** was discussed for testing React components and user interactions.
 - **Vitest** was discussed as a unit testing framework for the React.js project.
 - The team discussed how Vitest and React Testing Library can be used together for frontend testing.
-- The team discussed the backend development approach using **Node.js**.
+- The team discussed the backend development approach using **Node.js** and backend testing for individual feature.
 - The team discussed frontend-backend integration requirements.
 - The team agreed to include testing as part of the development process.
 - The team agreed to continue development and testing according to the project requirements and SRS.
@@ -42,6 +42,7 @@
 - Review frontend-backend integration requirements.
 - Prepare unit test cases for suitable implemented features.
 - Continue reviewing testing requirements during development.
+- continue backend test for features
 - Coordinate frontend, backend, database, and testing activities.
 
 ---
@@ -50,7 +51,7 @@
 
 | Action | Allocated Team Member(s) | Deadline |
 |---|---|---|
-| Selection and evaluation of React testing tools | Faruque Hossain Rumi | As required |
+| Selection and evaluation of React testing tools and backend testing tools | Faruque Hossain Rumi | As required |
 | Review of testing and development tasks | Mohammad Hasibur Rahman | As required |
 | Selection and evaluation of Vitest for unit testing | Mohammad Mansib Newaz | As required |
 
