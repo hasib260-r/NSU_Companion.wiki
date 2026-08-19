@@ -1,12 +1,85 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📅 Meeting Minutes 4</h1><h2>📅 Date / Location</h2><p><strong>Date:</strong> 14-AUG-2026<br><strong>Location:</strong> Discord</p><hr><h2>👥 Attendees</h2><ul><li><p>Faruque Hossain Rumi (FHR)</p></li><li><p>Mohammad Hasibur Rahman (MHR)</p></li><li><p>Mohammad Mansib Newaz (MMN)</p></li></ul><p><strong>Start Time:</strong> 7:00 PM<br><strong>End Time:</strong> 8:00 PM</p><hr><h2>✅ Decisions</h2><ul><li><p>The team reviewed the current progress of the React.js frontend development.</p></li><li><p>The team discussed the backend development using Node.js.</p></li><li><p>The team discussed frontend-backend integration for the assigned features.</p></li><li><p>The team agreed that each member will be responsible for the frontend, backend, and testing of their assigned feature(s).</p></li><li><p>The team discussed the testing requirements for the implemented features.</p></li><li><p>The team agreed to perform testing for each member's assigned feature(s).</p></li><li><p>The team discussed database and integration requirements.</p></li><li><p>The team reviewed the development and testing responsibilities of all three members.</p></li><li><p>The team agreed that all assigned frontend, backend, and testing work should be completed by <strong>19-AUG-2026</strong>.</p></li><li><p>The team agreed to coordinate frontend, backend, database, and testing activities during implementation.</p></li></ul><hr><h2>📌 Actions</h2><ul><li><p>Continue React.js frontend development for the assigned features.</p></li><li><p>Continue Node.js backend development for the assigned features.</p></li><li><p>Connect the frontend with the corresponding backend APIs.</p></li><li><p>Perform testing for the implemented features.</p></li><li><p>Review and resolve frontend, backend, and integration issues.</p></li><li><p>Review database requirements for the implemented features.</p></li><li><p>Complete all assigned frontend, backend, and testing activities by <strong>19-AUG-2026</strong>.</p></li><li><p>Review the overall implementation progress.</p></li></ul><hr><h2>📋 Task Allocation</h2>
-Action | Allocated Team Member(s) | Deadline
---     | --             | --
-Frontend, Backend, and Testing of assigned feature(s) |       Faruque Hossain Rumi       |    19-AUG-2026
-Frontend, Backend, and Testing of assigned feature(s) |     Mohammad Hasibur Rahman      |    19-AUG-2026
-Frontend, Backend, and Testing of assigned feature(s) |     Mohammad Mansib Newaz        |    19-AUG-2026
+# 📅 Meeting Minutes 4
 
-<hr><h2>🚀 Next Steps</h2><ul><li><p>Complete the frontend implementation of the assigned features.</p></li><li><p>Complete the Node.js backend implementation of the assigned features.</p></li><li><p>Complete frontend-backend integration.</p></li><li><p>Perform unit testing for the implemented features.</p></li><li><p>Review and fix identified issues.</p></li><li><p>Complete all assigned work by <strong>19-AUG-2026</strong>.</p></li><li><p>Review the completed implementation and testing results.</p></li><li><p>Continue coordination among all team members for the remaining project activities.</p></li></ul><blockquote><p>💡 <strong>Note:</strong> Development and testing responsibilities may be adjusted according to project requirements and implementation progress.</p></blockquote></body></html><!--EndFragment-->
-</body>
-</html>
+## 📅 Date / Location
+
+**Date:** 14-AUG-2026
+**Location:** Discord
+
+---
+
+## 👥 Attendees
+
+* Faruque Hossain Rumi (FHR)
+* Mohammad Hasibur Rahman (MHR)
+* Mohammad Mansib Newaz (MMN)
+
+**Start Time:** 7:00 PM
+**End Time:** 8:00 PM
+
+---
+
+## ✅ Decisions
+
+* The team reviewed the current progress of the React.js frontend development.
+* The team discussed the backend development using Node.js.
+* The team discussed the integration between the frontend and backend for the assigned features.
+* The team agreed that each member will be responsible for the frontend, backend, and testing of their assigned feature(s).
+* The team discussed the testing requirements for the implemented features.
+* The team agreed to perform appropriate testing for each member's assigned feature(s).
+* The team discussed database and frontend-backend integration requirements.
+* The team reviewed the development and testing responsibilities of all three members.
+* The team agreed that all assigned frontend, backend, and testing work should be completed by **19-AUG-2026**.
+* The team agreed to coordinate frontend, backend, database, and testing activities during implementation.
+
+---
+
+## 📌 Actions
+
+* Continue React.js frontend development for the assigned features.
+* Continue Node.js backend development for the assigned features.
+* Connect the frontend with the corresponding backend APIs.
+* Perform testing for the implemented features.
+* Review and resolve frontend, backend, and integration issues.
+* Review database requirements for the implemented features.
+* Complete all assigned frontend, backend, and testing activities by **19-AUG-2026**.
+* Review the overall implementation progress.
+
+---
+
+## 📋 Task Allocation
+
+### 👨‍💻 Faruque Hossain Rumi
+
+* **Frontend Development:** Assigned feature(s)
+* **Backend Development:** Assigned feature(s)
+* **Testing:** Assigned feature(s)
+* **Deadline:** 19-AUG-2026
+
+### 👨‍💻 Mohammad Hasibur Rahman
+
+* **Frontend Development:** Assigned feature(s)
+* **Backend Development:** Assigned feature(s)
+* **Testing:** Assigned feature(s)
+* **Deadline:** 19-AUG-2026
+
+### 👨‍💻 Mohammad Mansib Newaz
+
+* **Frontend Development:** Assigned feature(s)
+* **Backend Development:** Assigned feature(s)
+* **Testing:** Assigned feature(s)
+* **Deadline:** 19-AUG-2026
+
+---
+
+## 🚀 Next Steps
+
+* Complete the frontend implementation of the assigned features.
+* Complete the Node.js backend implementation of the assigned features.
+* Complete frontend-backend integration.
+* Perform unit testing for the implemented features.
+* Review and fix identified issues.
+* Complete all assigned work by **19-AUG-2026**.
+* Review the completed implementation and testing results.
+* Continue coordination among all team members for the remaining project activities.
+
+> 💡 **Note:** Development and testing responsibilities may be adjusted according to project requirements and implementation progress.
